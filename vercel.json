@@ -1,0 +1,19 @@
+{
+  "buildCommand": "bash build.sh",
+  "functions": {
+    "manage.py": {
+      "memory": 512,
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/static/(.*)",
+      "destination": "/static/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/manage.py"
+    }
+  ]
+}

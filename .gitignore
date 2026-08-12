@@ -1,0 +1,39 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据库
+db.sqlite3
+*.db
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+
+# 环境变量
+.env
+*.env
+
+# 静态文件
+staticfiles/
+media/
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# 临时文件
+*.tmp
+*.swp
+*.bak
+
+# Git
+*.orig
+*.rej
